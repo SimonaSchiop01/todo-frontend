@@ -1,0 +1,55 @@
+.task {
+  display: flex;
+  background-color: rgba(33, 32, 32, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.task:hover {
+  background-color: rgb(102, 101, 101);
+}
+
+.task .leftSide {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task .circle {
+  width: 14px;
+  height: 14px;
+  border: 1px solid white;
+  border-radius: 50%;
+  position:relative;
+}
+
+.task .checked{
+  position: absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  font-size: 8px;
+}
+
+.task .text {
+  color: white;
+}
+
+.Icons {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+@media (hover: hover) {
+  .Icons {
+    opacity: 0;
+  }
+
+  .task:hover .Icons {
+    opacity: 1;
+  }
+}

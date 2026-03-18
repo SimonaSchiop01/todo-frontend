@@ -1,0 +1,177 @@
+.overlay{
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background-color: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal{
+  width:575px;
+  background-color: rgb(33, 32, 32);
+  height: 550px;
+  border-radius:10px;
+}
+
+.modal form{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch; 
+  padding:24px;
+  height:100%;
+  width:100%;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.formDataCompleted{
+  display: flex;
+  align-items: center;
+  gap:3px;
+}
+
+.closeIcon{
+  display: flex;
+  align-items: center;
+}
+
+.completed{
+  display: flex;
+  align-items: center;
+  gap:5px;
+  color:rgb(0, 140, 255);
+  cursor:pointer;
+}
+
+.circle{
+  height:14px;
+  width:14px;
+  background-color:rgb(0, 140, 255);
+  border-radius: 50%;
+  position: relative;
+}
+
+.circle .checkedIcon{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  font-size: 8px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.completedText{
+  font-size: 12px;
+}
+
+.uncompletedText{
+  font-size: 12px;
+}
+
+.uncompletedText:hover{
+  color:rgb(0, 140, 255);
+  cursor:pointer;
+}
+
+.completed, .uncompletedText{
+  border: 1px solid transparent;
+  padding: 6px 10px;
+  border-radius:16px;
+}
+
+.clickEffect{
+  border-color: rgb(106, 103, 103);
+  background-color: rgb(106, 103, 103);
+}
+
+.completedActive {
+  border: 1px solid #ccc;
+  background-color: #f2f2f2;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.closeIcon{
+  display: flex;
+  justify-content: end;
+  cursor:pointer;
+}
+
+.formContent{
+  display: flex;
+  flex-direction: column;
+  gap:40px;
+}
+
+.formContent .text{
+  font-size:24px;
+}
+
+.formData{
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap:15px;
+  width:100%;
+}
+
+.formData input, 
+.formData textarea{
+  border:none;
+  outline:none;
+  background-color: inherit;
+  color:white;
+  font-size:16px;
+  width:100%;
+}
+
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap:20px;
+}
+
+.saveButton{
+  cursor:pointer;
+  padding: 10px 5px;
+  border-radius:10px;
+  color:rgb(33, 32, 32)
+}
+
+.saveButton:hover{
+  background-color: rgb(0, 140, 255);
+  color: black;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:768px){
+  .overlay{
+    align-items: flex-end;
+  }
+
+  .modal{
+    height:100vh;
+    width:100%;
+    border-radius: 0;
+    animation: slideUp 0.3s ease-out;
+  }
+}
